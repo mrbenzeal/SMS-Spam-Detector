@@ -1,0 +1,38 @@
+{
+  "dataset_rows_after_cleaning": 5167,
+  "selected_model": "multinomial_nb",
+  "evaluation": {
+    "multinomial_nb": {
+      "accuracy": 0.9680851063829787,
+      "spam_precision": 1.0,
+      "spam_recall": 0.7480916030534351,
+      "confusion_matrix": [
+        [
+          903,
+          0
+        ],
+        [
+          33,
+          98
+        ]
+      ]
+    },
+    "logistic_regression": {
+      "accuracy": 0.9825918762088974,
+      "spam_precision": 0.9185185185185185,
+      "spam_recall": 0.9465648854961832,
+      "confusion_matrix": [
+        [
+          892,
+          11
+        ],
+        [
+          7,
+          124
+        ]
+      ]
+    }
+  },
+  "split": "80/20 stratified holdout, random_state=42",
+  "limitations": "English historical SMS; patterns change and adversarial texts can bypass this model. Confidence is an uncalibrated model estimate."
+}
