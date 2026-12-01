@@ -37,8 +37,9 @@ Open `analysis.ipynb` from this folder for a guided and executable record of exp
 3. Deploy and verify the app loads the committed model and returns an output for a sample input.
 4. Record your actual live `.streamlit.app` URL below (never invent it).
 
-**Public repository:** _Add URL after publishing_  
-**Live Streamlit app:** _Add URL after deploying and testing_
+**Public repository:** [Link](https://github.com/mrbenzeal/SMS-Spam-Detector) 
+
+**Live Streamlit app:** [Link](https://sms-spam-detector-by-mrbenzeal.streamlit.app)
 
 ## Limitations and ethics
 The dataset contains older English SMS. Scammers change tactics and model probabilities are not calibrated security guarantees.
