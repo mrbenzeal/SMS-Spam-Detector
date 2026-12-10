@@ -27,7 +27,8 @@ Unsolicited and deceptive SMS messages create security and productivity risks. A
 
 - Source: [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection)
 - Records used: 5,167 after cleaning
-- Inputs and target: English SMS text; target: ham or spam.
+- Inputs: English SMS text.
+- Target: ham or spam.
 
 ## Technology stack
 
