@@ -113,6 +113,14 @@ Historical English text may not represent new scams, other languages or adversar
 
 Evaluate current multilingual spam, tune thresholds, compare additional text models and monitor drift.
 
+##  :movie_camera: Video Demo
+- After a brief introduction, let's dive a little deeper into the project.
+- Here is the walkthrough of the SMS Spam Detection project.
+
+https://github.com/user-attachments/assets/c8f2a6b7-1052-4af4-9800-438152ec6f5d
+
+<p align="center">Video Demonstration</p>
+
 ## Author and license
 
 I am **Obinna Ani**, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
